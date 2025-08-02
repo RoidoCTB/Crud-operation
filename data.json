@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "profile": "lloyd.jpeg",
+    "name": "Lloyd"
+  },
+  {
+    "id": 2,
+    "profile": "roido.jpeg",
+    "name": "Roido"
+  },
+  {
+    "id": 3,
+    "profile": "goofy.jpeg",
+    "name": "Goofy"
+  }
+]
